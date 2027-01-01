@@ -28,7 +28,7 @@
     "@types/node": "^24.12.4",
     "typescript": "^6.0.3",
     "vitepress": "^2.0.0-alpha.21",
-    "tsdown": "^0.23.7"
+    "tsdown": "^0.23.13"
   },
   "repository": {
     "type": "git",
